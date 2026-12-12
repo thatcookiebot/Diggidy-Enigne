@@ -1,4 +1,4 @@
-![Diggidy Engine logo](https://raw.githubusercontent.com/4ian/Diggidy Engine/master/newIDE/Diggidy Engine%20banner.png "Diggidy Engine logo")
+![Diggidy Engine logo](https://raw.githubusercontent.com/4ian/Diggidy-Engine/master/newIDE/DiggidyEnginebanner.png "Diggidy Engine logo")
 
 Diggidy Engine is a **full-featured, no-code, open-source** game development software. You can build **2D and 3D** for mobile (iOS, Android), desktop and the web. Diggidy Engine is designed to be fast and incredibly intuitive: make games using an easy-to-understand yet powerful event-based system and modular behaviors.
 
